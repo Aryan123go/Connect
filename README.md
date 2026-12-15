@@ -167,17 +167,17 @@ The owner is automatically added as a project member with role `OWNER`. `id`, ti
 
 Tick each box only after you have seen it pass on your own machine with the Postman collection (or `docs/TESTING.md`):
 
-- [ ] Application starts and `GET /health` returns 200
-- [ ] Developer: create, get by id, list, PUT, PATCH (untouched fields unchanged), explicit `null` ignored, `""` clears optional field, `skillIds: []` clears skills
-- [ ] Developer: skill search with a matching skill (case-insensitive, no duplicates) and a non-matching skill (`[]`)
-- [ ] Developer: unknown id -> 404 (GET, PUT, PATCH); duplicate e-mail / phone -> 409 (POST, PUT, PATCH); unknown skill id -> 404; missing name -> 400
-- [ ] Project: create (defaults to `OPEN`, owner added as `OWNER` member), get by id, list, PUT, PATCH (untouched fields unchanged), explicit `null` ignored
-- [ ] Project: skill search (match, case-insensitive, no duplicates; non-match returns `[]`)
-- [ ] Project: projects by developer (200), unknown developer (404)
-- [ ] Project: unknown id -> 404 (GET, PUT, PATCH); unknown owner -> 404; duplicate title for same owner -> 409 (POST and PATCH); PUT with own unchanged title -> 200; invalid status / missing title -> 400
-- [ ] Rows visible in pgAdmin (`developers`, `developer_skills`, `projects`, `project_members`)
-- [ ] After stopping and restarting the app, the same records are still returned
-- [ ] Response JSON contains only DTO fields (no `ownedProjects` / `enrolledProjects` / recursive structures)
+- [x] Application starts and `GET /health` returns 200
+- [x] Developer: create, get by id, list, PUT, PATCH (untouched fields unchanged), explicit `null` ignored, `""` clears optional field, `skillIds: []` clears skills
+- [x] Developer: skill search with a matching skill (case-insensitive, no duplicates) and a non-matching skill (`[]`)
+- [x] Developer: unknown id -> 404 (GET, PUT, PATCH); duplicate e-mail / phone -> 409 (POST, PUT, PATCH); unknown skill id -> 404; missing name -> 400
+- [x] Project: create (defaults to `OPEN`, owner added as `OWNER` member), get by id, list, PUT, PATCH (untouched fields unchanged), explicit `null` ignored
+- [x] Project: skill search (match, case-insensitive, no duplicates; non-match returns `[]`)
+- [x] Project: projects by developer (200), unknown developer (404)
+- [x] Project: unknown id -> 404 (GET, PUT, PATCH); unknown owner -> 404; duplicate title for same owner -> 409 (POST and PATCH); PUT with own unchanged title -> 200; invalid status / missing title -> 400
+- [x] Rows visible in pgAdmin (`developers`, `developer_skills`, `projects`, `project_members`)
+- [x] After stopping and restarting the app, the same records are still returned
+- [x] Response JSON contains only DTO fields (no `ownedProjects` / `enrolledProjects` / recursive structures)
 
 ## 9. Limitations / incomplete work
 
