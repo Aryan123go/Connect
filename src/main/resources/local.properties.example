@@ -1,0 +1,4 @@
+# Copy this file to local.properties (same folder). local.properties is git-ignored.
+spring.datasource.url=jdbc:postgresql://localhost:5432/devconnectb
+spring.datasource.username=postgres
+spring.datasource.password=YOUR_POSTGRES_PASSWORD
