@@ -35,3 +35,4 @@ build/
 ### DevConnect: local secrets (never commit) ###
 src/main/resources/local.properties
 *.env
+*.zip

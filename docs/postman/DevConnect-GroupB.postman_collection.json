@@ -2,7 +2,7 @@
   "info": {
     "name": "DevConnect Group B API",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "description": "Run folders in order: Developers first, then Projects. Needs skills seeded (docs/sql/seed_skills.sql) and empty developers/projects tables for the first run."
+    "description": "DevConnect Lab 01 - Group B (Developer + Project modules).\n\nBefore running: start the app (port 8080) and run docs/sql/seed_skills.sql once so skill ids 1-6 exist.\nOptional clean run: TRUNCATE project_members, projects, developer_skills, developers RESTART IDENTITY CASCADE;\n\nRun the 'Developers' folder first (it sets devId and dev2Id), then the 'Projects' folder, in order.\nEvery request has Postman tests; all should be green."
   },
   "variable": [
     {
@@ -744,7 +744,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"title\": \"DevConnect Mobile App\",\n  \"description\": \"Cross-platform app for the DevConnect community\",\n  \"ownerId\": \"{{devId}}\"\n}",
+              "raw": "{\n  \"title\": \"DevConnect Mobile App\",\n  \"description\": \"Cross-platform app for the DevConnect community\",\n  \"ownerId\": {{devId}}\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -781,7 +781,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"title\": \"Open Source Dashboard\",\n  \"description\": \"Analytics dashboard\",\n  \"status\": \"IN_PROGRESS\",\n  \"ownerId\": \"{{dev2Id}}\"\n}",
+              "raw": "{\n  \"title\": \"Open Source Dashboard\",\n  \"description\": \"Analytics dashboard\",\n  \"status\": \"IN_PROGRESS\",\n  \"ownerId\": {{dev2Id}}\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -817,7 +817,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"title\": \"devconnect mobile app\",\n  \"description\": \"Same title, different case\",\n  \"ownerId\": \"{{devId}}\"\n}",
+              "raw": "{\n  \"title\": \"devconnect mobile app\",\n  \"description\": \"Same title, different case\",\n  \"ownerId\": {{devId}}\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -887,7 +887,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"description\": \"No title\",\n  \"ownerId\": \"{{devId}}\"\n}",
+              "raw": "{\n  \"description\": \"No title\",\n  \"ownerId\": {{devId}}\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -922,7 +922,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"title\": \"Bad Status\",\n  \"description\": \"x\",\n  \"status\": \"FINISHED\",\n  \"ownerId\": \"{{devId}}\"\n}",
+              "raw": "{\n  \"title\": \"Bad Status\",\n  \"description\": \"x\",\n  \"status\": \"FINISHED\",\n  \"ownerId\": {{devId}}\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -1355,7 +1355,7 @@
             },
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"title\": \"Second Project\",\n  \"description\": \"for conflict test\",\n  \"ownerId\": \"{{devId}}\"\n}",
+              "raw": "{\n  \"title\": \"Second Project\",\n  \"description\": \"for conflict test\",\n  \"ownerId\": {{devId}}\n}",
               "options": {
                 "raw": {
                   "language": "json"
